@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080817">
+  <meta name="description" content="A little universe made for Raphiphat and Wiratchaphum.">
+  <title>Our Little Universe — Raphiphat × Wiratchaphum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="space-bg" aria-hidden="true">
+    <div class="nebula nebula-one"></div><div class="nebula nebula-two"></div>
+    <div id="stars"></div><div class="shooting-star"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">✦ OUR LITTLE UNIVERSE</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#story">Our Story</a><a href="#counter">Our Time</a><a href="#memories">Memories</a>
+      <a href="#melody">Our Melody</a><a href="#letter">A Letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="moon">☾</div>
+      <p class="eyebrow">A SPECIAL PLACE IN THE UNIVERSE</p>
+      <p class="thai-whisper">จักรวาลเล็ก ๆ ที่มีเราอยู่ด้วยกัน</p>
+      <h1>Our Little <span>Universe</span></h1>
+      <p class="hero-names">Raphiphat <i>×</i> Wiratchaphum</p>
+      <p class="hero-copy">In a universe full of stars,<br>I'm glad I found you.</p>
+      <p class="thai-line">ท่ามกลางดวงดาวมากมาย ดีใจที่ได้พบเธอ</p>
+      <div class="hero-date">DECEMBER 14, 2025 <span>✦</span> FOREVER</div>
+      <a class="primary-btn" href="#story">Enter Our Universe <span>✦</span></a>
+      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">CHAPTERS WRITTEN IN THE STARS</p>
+        <h2>Our <em>Story</em></h2>
+        <p>Every star holds a memory. Every memory brings me back to you.</p>
+        <p class="thai-line">ทุกดวงดาวเก็บเรื่องราว และทุกเรื่องราวพาฉันกลับมาหาเธอ</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-star">✦</span><div class="timeline-card">
+            <span class="card-kicker">THE FIRST CHAPTER</span><h3>First Meeting</h3>
+            <p>The beginning of a story I never knew would mean so much.</p>
+            <button class="text-btn" data-memory="First Meeting" data-message="เราพบกันครั้งแรกด้วยสาเหตุที่แปลกประหลาด ทักหากันเพราะคนแย่ๆคนหนึ่งที่สร้างปัญหาให้เรา">Open this memory ↗</button>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-star">✦</span><div class="timeline-card">
+            <span class="card-kicker">A NEW CONNECTION</span><h3>First Conversation</h3>
+            <p>A simple conversation slowly became something special.</p>
+            <button class="text-btn" data-memory="First Conversation" data-message="จากนั้นก็คุยระบายเรื่องที่ทุกข์ เลียแผลให้กันทั้งที่รู้จักกันไม่นานและไม่ใช่คู่รัก">Open this memory ↗</button>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-star">✦</span><div class="timeline-card">
+            <span class="card-kicker">THE DAY WE CHOSE US</span><h3>December 14, 2025</h3>
+            <p>The day our little universe became ours.</p>
+            <button class="text-btn" data-memory="The Beginning" data-message="December 14, 2025. One date, two hearts, and a whole universe of possibilities.">Open this memory ↗</button>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-star">✦</span><div class="timeline-card">
+            <span class="card-kicker">OUR FIRST MILESTONE</span><h3>One Year Together</h3>
+            <p>One year, countless memories, and so much more to come.</p>
+            <button class="text-btn" data-memory="One Year Together" data-message="Thank you for being part of my universe. This is only the beginning.">Open this memory ↗</button>
+          </div>
+        </article>
+      </div>
+      <p class="edit-note">You can personalize these chapters in <code>script.js</code>.</p>
+    </section>
+
+    <section class="section counter-section" id="counter">
+      <div class="section-heading">
+        <p class="eyebrow">EVERY SECOND MATTERS</p><h2>Our Time <em>Together</em></h2>
+        <p>Every moment with you is a beautiful memory.</p>
+        <p class="thai-line">ทุกช่วงเวลาที่มีเธอ คือความทรงจำที่สวยงาม</p>
+      </div>
+      <div class="counter-grid">
+        <div class="counter-box"><strong id="days">000</strong><span>DAYS</span></div>
+        <div class="counter-box"><strong id="hours">00</strong><span>HOURS</span></div>
+        <div class="counter-box"><strong id="minutes">00</strong><span>MINUTES</span></div>
+        <div class="counter-box"><strong id="seconds">00</strong><span>SECONDS</span></div>
+      </div>
+      <p class="counter-caption" id="counterCaption">Since December 14, 2025 — and counting.</p>
+      <p class="soft-quote">“And every second, I choose you again.”</p>
+    </section>
+
+    <section class="section memory-section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">A COLLECTION OF OUR MOMENTS</p><h2>Memory <em>Galaxy</em></h2>
+        <p>Every picture tells a story. Every moment belongs to us.</p>
+        <p class="thai-line">ภาพทุกภาพมีเรื่องราว และทุกเรื่องราวเป็นของเรา</p>
+      </div>
+      <div class="photo-gallery">
+        <button class="polaroid tilt-left" data-photo="assets/cover/photos/photo1.png" data-caption="Our First Memory">
+          <img src="assets/cover/photos/photo1.png" alt="Replace with your first memory" onerror="this.src='assets/cover/photo-placeholder.svg'"><span>Our First Memory</span>
+        </button>
+        <button class="polaroid tilt-right" data-photo="assets/cover/photos/photo2.jpg" data-caption="A Beautiful Day">
+          <img src="assets/cover/photos/photo2.jpg" alt="Replace with a beautiful day" onerror="this.src='assets/cover/photo-placeholder.svg'"><span>A Beautiful Day</span>
+        </button>
+        <button class="polaroid tilt-right" data-photo="assets/cover/photos/photo3.png" data-caption="Just You & Me">
+          <img src="assets/cover/photos/photo3.png" alt="Replace with a photo of you two" onerror="this.src='assets/cover/photo-placeholder.svg'"><span>Just You &amp; Me</span>
+        </button>
+        <button class="polaroid tilt-left" data-photo="assets/cover/photos/photo4.png" data-caption="Forever Remembered">
+          <img src="assets/cover/photos/photo4.png" alt="Replace with a favorite memory" onerror="this.src='assets/cover/photo-placeholder.svg'"><span>Forever Remembered</span>
+        </button>
+      </div>
+      <p class="edit-note">Replace photo1.jpg – photo4.jpg inside <code>assets/photos/</code>.</p>
+    </section>
+
+    <section class="section melody-section" id="melody">
+      <div class="section-heading">
+        <p class="eyebrow">A SOUNDTRACK FOR TWO HEARTS</p><h2>Our <em>Melody</em></h2>
+        <p>Some songs feel like a place. This one feels like us.</p>
+      </div>
+      <div class="music-card">
+        <div class="record-wrap"><div class="record"><div class="record-center">✦</div></div></div>
+        <div class="music-info">
+          <span class="card-kicker">OUR SPECIAL SONG</span>
+          <h3 id="songTitle">A Song for Us</h3><p id="songArtist">Raphiphat × Wiratchaphum</p>
+          <audio id="audioPlayer" preload="metadata"></audio>
+          <div class="audio-controls">
+            <button id="playButton" class="play-button" aria-label="Play song">▶</button>
+            <div class="audio-progress"><div class="progress-track"><div id="progressFill"></div></div><div class="audio-time"><span id="currentTime">0:00</span><span id="duration">0:00</span></div></div>
+          </div>
+          <p class="music-hint" id="songNote">Add your song file to assets/music/ and update script.js.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE SOMETHING FROM MY HEART</p><h2>A Letter <em>For You</em></h2>
+        <p>There are things I want you to know, today and always.</p>
+        <p class="thai-line">มีบางคำที่อยากบอกเธอ ทั้งวันนี้และตลอดไป</p>
+      </div>
+      <button class="envelope" id="openLetter" aria-label="Open your letter">
+        <span class="envelope-star">✦</span><span class="envelope-label">OPEN WITH LOVE</span><span class="envelope-flap"></span>
+      </button>
+      <p class="letter-instruction">Tap the envelope to open your letter.</p>
+      <div class="letter-paper" id="letterPaper" aria-hidden="true">
+        <button class="letter-close" id="closeLetter" aria-label="Close letter">×</button>
+        <p class="letter-kicker">TO MY FAVORITE PERSON</p>
+        <h3>Dear Wiratchaphum,</h3>
+        <p>One year ago, our story began. Since then, you've become part of so many little moments that make my days brighter.</p>
+        <p>หนึ่งปีที่ผ่านมา ขอบคุณที่เข้ามาเป็นส่วนหนึ่งของวันธรรมดา ๆ และทำให้มันพิเศษขึ้น</p>
+        <p>Thank you for every laugh, every conversation, every memory, and for being someone I get to choose every day.</p>
+        <p>ขอบคุณสำหรับรอยยิ้ม บทสนทนา และความทรงจำทั้งหมดที่เราสร้างด้วยกัน</p>
+        <p>I don't know exactly what every tomorrow will look like, but I hope I get to discover it with you.</p>
+        <p>ไม่รู้ว่าพรุ่งนี้จะเป็นอย่างไร แต่หวังว่าจะได้ค่อย ๆ เรียนรู้มันไปพร้อมกับเธอ</p>
+        <p class="letter-sign">With all my love,<br><strong>Raphiphat</strong> ♡</p>
+      </div>
+    </section>
+
+    <section class="section future-section" id="future">
+      <div class="section-heading">
+        <p class="eyebrow">THE STORY IS STILL UNFOLDING</p><h2>Our <em>Future</em></h2>
+        <p>There are still a thousand places to go and a million moments to make.</p>
+      </div>
+      <div class="future-grid">
+        <div class="future-card"><span>01 ✧</span><h3>More Adventures</h3><p>Let's discover new places and make new memories.</p></div>
+        <div class="future-card"><span>02 ✧</span><h3>Little Moments</h3><p>Let's keep finding magic in ordinary days.</p></div>
+        <div class="future-card"><span>03 ✧</span><h3>Growing Together</h3><p>Let's support each other through every chapter.</p></div>
+      </div>
+      <p class="soft-quote">“Wherever life takes us, I hope we keep finding our way back to each other.”</p>
+    </section>
+
+    <section class="ending section" id="ending">
+      <div class="ending-heart">♡</div><p class="eyebrow">TO BE CONTINUED...</p>
+      <h2>Our story doesn't end here.</h2>
+      <p>Happy First Anniversary</p>
+      <p class="thai-line">สุขสันต์วันครบรอบ 1 ปีนะ</p>
+      <div class="ending-names">Raphiphat <span>×</span> Wiratchaphum</div>
+      <a class="primary-btn" href="#home">Back to our universe ↑</a>
+      <footer>Made with love, just for you. <span>✦</span> 14.12.2026</footer>
+    </section>
+  </main>
+
+  <div class="memory-modal" id="memoryModal" role="dialog" aria-modal="true" aria-labelledby="memoryTitle">
+    <div class="memory-dialog"><button class="modal-close" id="closeMemory" aria-label="Close">×</button><span class="card-kicker">A MEMORY OF US</span><h3 id="memoryTitle"></h3><p id="memoryText"></p></div>
+  </div>
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="modal-close" id="closePhoto" aria-label="Close">×</button><img id="expandedPhoto" src="" alt="Memory"><h3 id="photoCaption"></h3>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

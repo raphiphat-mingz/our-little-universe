@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<defs><radialGradient id="g"><stop stop-color="#39265d"/><stop offset="1" stop-color="#100d20"/></radialGradient></defs>
+<rect width="800" height="800" fill="url(#g)"/>
+<circle cx="400" cy="350" r="110" fill="none" stroke="#b99be9" stroke-width="3" opacity=".65"/>
+<path d="M450 250a115 115 0 1 0 90 170a105 105 0 0 1-90-170" fill="#d8c5ff" opacity=".85"/>
+<g fill="#fff"><circle cx="180" cy="180" r="4"/><circle cx="650" cy="210" r="3"/><circle cx="600" cy="560" r="4"/><circle cx="210" cy="600" r="3"/><circle cx="350" cy="120" r="2"/></g>
+<text x="400" y="680" text-anchor="middle" fill="#e5d8f8" font-family="Georgia,serif" font-size="28">Your memory goes here</text>
+</svg>
